@@ -1,0 +1,38 @@
+{
+ "note": "半自动维护：人工整理，来源见每条 source",
+ "events": [
+  {
+   "id": "ff_ff16_rerun",
+   "game": "ff",
+   "title": "FF14 × FF16 联动复刻",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-11-18T16:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2026-12-09T22:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "ff_mogmog_2",
+   "game": "ff",
+   "title": "莫古莫古★大收集 天文的行路 第2阶段",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-12-01T16:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-01-12T15:59:00+08:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-07T08:00:00Z"
+}

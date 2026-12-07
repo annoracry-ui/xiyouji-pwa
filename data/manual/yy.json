@@ -1,0 +1,23 @@
+{
+ "note": "半自动维护：人工整理，来源见每条 source",
+ "events": [
+  {
+   "id": "yy_jiangnan",
+   "game": "yy",
+   "title": "二周年前瞻与江南版本",
+   "source": "https://n.yam.com/Article/20261201870435",
+   "stages": [
+    {
+     "title": "年度前瞻发布会",
+     "time": "2026-12-04T20:30:00+08:00"
+    },
+    {
+     "title": "江南版本「最忆江南」上线",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-07T08:00:00Z"
+}

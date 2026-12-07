@@ -1,0 +1,135 @@
+{
+ "updatedAt": "2026-12-07T08:14:47.650Z",
+ "games": {
+  "ark": {
+   "status": "ok",
+   "kind": "manual",
+   "at": "2026-12-07T08:00:00Z"
+  },
+  "yy": {
+   "status": "ok",
+   "kind": "manual",
+   "at": "2026-12-07T08:00:00Z"
+  },
+  "ff": {
+   "status": "ok",
+   "kind": "manual",
+   "at": "2026-12-07T08:00:00Z"
+  },
+  "jx": {
+   "status": "ok",
+   "kind": "manual",
+   "at": "2026-12-07T08:00:00Z"
+  }
+ },
+ "events": [
+  {
+   "id": "ark_starsleep",
+   "game": "ark",
+   "title": "SideStory「星星不愿入睡」",
+   "source": "https://ak.hypergryph.com/news/4913",
+   "stages": [
+    {
+     "title": "活动开启",
+     "time": "2026-12-02T12:00:00+08:00"
+    },
+    {
+     "title": "「嬉闹惊梦」开启",
+     "time": "2026-12-09T16:00:00+08:00"
+    },
+    {
+     "title": "两段关卡关闭",
+     "time": "2026-12-16T03:59:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2026-12-23T03:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "ark_garrison_1",
+   "game": "ark",
+   "title": "卫戍协议·规程·序列 I",
+   "source": "https://www.sina.cn/news/detail/5357642605922738.html",
+   "stages": [
+    {
+     "title": "规程开启",
+     "time": "2026-11-08T16:00:00+08:00"
+    },
+    {
+     "title": "第一部分结束",
+     "time": "2026-12-10T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "第二部分结束",
+     "time": "2026-12-16T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_jiangnan",
+   "game": "yy",
+   "title": "二周年前瞻与江南版本",
+   "source": "https://n.yam.com/Article/20261201870435",
+   "stages": [
+    {
+     "title": "年度前瞻发布会",
+     "time": "2026-12-04T20:30:00+08:00"
+    },
+    {
+     "title": "江南版本「最忆江南」上线",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "ff_ff16_rerun",
+   "game": "ff",
+   "title": "FF14 × FF16 联动复刻",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-11-18T16:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2026-12-09T22:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "ff_mogmog_2",
+   "game": "ff",
+   "title": "莫古莫古★大收集 天文的行路 第2阶段",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-12-01T16:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-01-12T15:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_20261207_patch",
+   "game": "jx",
+   "title": "12月7日版本更新",
+   "source": "https://jx3.seasungames.cn/#/",
+   "stages": [
+    {
+     "title": "版本更新",
+     "time": "2026-12-07T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  }
+ ]
+}
