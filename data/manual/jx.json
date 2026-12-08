@@ -1,14 +1,14 @@
 {
- "note": "鍗婅嚜鍔ㄧ淮鎶わ細浜哄伐鏁寸悊锛屾潵婧愯姣忔潯 source",
+ "note": "半自动维护：人工整理，来源见每条 source",
  "events": [
   {
    "id": "jx_20261207_patch",
    "game": "jx",
-   "title": "12鏈�7鏃ョ増鏈洿鏂�",
+   "title": "12月7日版本更新",
    "source": "https://jx3.seasungames.cn/#/",
    "stages": [
     {
-     "title": "鐗堟湰鏇存柊",
+     "title": "版本更新",
      "time": "2026-12-07T00:00:00+08:00",
      "allDay": true
     }
@@ -16,4 +16,4 @@
   }
  ],
  "updatedAt": "2026-12-07T08:00:00Z"
-}{汁和
+}
