@@ -68,4 +68,3 @@ export async function run(now=new Date(),adapt=adapters,out=OUT){
   console.log(GAMES.map(g=>g+":"+games[g].status).join(" "));return 0;
 }
 if(import.meta.url===`file://${process.argv[1]}`)process.exit(await run());
-{ｭｲﾖｭｺﾍ
