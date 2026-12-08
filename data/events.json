@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-07T08:14:47.650Z",
+ "updatedAt": "2026-12-08T02:14:26.688Z",
  "games": {
   "ark": {
    "status": "ok",
-   "kind": "manual",
-   "at": "2026-12-07T08:00:00Z"
+   "kind": "auto",
+   "at": "2026-12-08T02:14:27.294Z"
   },
   "yy": {
    "status": "ok",
@@ -17,55 +17,87 @@
    "at": "2026-12-07T08:00:00Z"
   },
   "jx": {
-   "status": "ok",
+   "status": "failed",
    "kind": "manual",
-   "at": "2026-12-07T08:00:00Z"
+   "at": "2026-12-07T08:00:00Z",
+   "error": "Unexpected non-whitespace character after JSON at position 349",
+   "failedAt": "2026-12-08T02:14:26.688Z"
   }
  },
  "events": [
   {
-   "id": "ark_starsleep",
+   "id": "ark_act56side",
    "game": "ark",
-   "title": "SideStory「星星不愿入睡」",
-   "source": "https://ak.hypergryph.com/news/4913",
+   "title": "星星不愿入睡",
+   "source": "https://prts.wiki/w/%E6%B4%BB%E5%8A%A8%E4%B8%80%E8%A7%88",
    "stages": [
     {
-     "title": "活动开启",
-     "time": "2026-12-02T12:00:00+08:00"
+     "title": "豢ｻ蜉ｨ蠑\u001a蜷ｯ",
+     "time": "2026-12-01T23:00:00.000Z"
     },
     {
-     "title": "「嬉闹惊梦」开启",
-     "time": "2026-12-09T16:00:00+08:00"
+     "title": "豢ｻ蜉ｨ扈捺據",
+     "time": "2026-12-15T19:59:59.000Z"
     },
     {
-     "title": "两段关卡关闭",
-     "time": "2026-12-16T03:59:00+08:00"
-    },
-    {
-     "title": "活动结束",
-     "time": "2026-12-23T03:59:00+08:00"
+     "title": "螂門干鬚�叙謌ｪ豁｢",
+     "time": "2026-12-22T19:59:59.000Z"
     }
    ]
   },
   {
-   "id": "ark_garrison_1",
+   "id": "ark_act46sre",
    "game": "ark",
-   "title": "卫戍协议·规程·序列 I",
-   "source": "https://www.sina.cn/news/detail/5357642605922738.html",
+   "title": "雪山降临1101",
+   "source": "https://prts.wiki/w/%E6%B4%BB%E5%8A%A8%E4%B8%80%E8%A7%88",
    "stages": [
     {
-     "title": "规程开启",
-     "time": "2026-11-08T16:00:00+08:00"
+     "title": "豢ｻ蜉ｨ蠑\u001a蜷ｯ",
+     "time": "2026-11-21T20:00:00.000Z"
     },
     {
-     "title": "第一部分结束",
-     "time": "2026-12-10T00:00:00+08:00",
-     "allDay": true
+     "title": "豢ｻ蜉ｨ扈捺據",
+     "time": "2026-12-01T19:59:59.000Z"
     },
     {
-     "title": "第二部分结束",
-     "time": "2026-12-16T00:00:00+08:00",
-     "allDay": true
+     "title": "螂門干鬚�叙謌ｪ豁｢",
+     "time": "2026-12-05T19:59:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ark_act55side",
+   "game": "ark",
+   "title": "时间啊，向前！",
+   "source": "https://prts.wiki/w/%E6%B4%BB%E5%8A%A8%E4%B8%80%E8%A7%88",
+   "stages": [
+    {
+     "title": "豢ｻ蜉ｨ蠑\u001a蜷ｯ",
+     "time": "2026-10-31T23:00:00.000Z"
+    },
+    {
+     "title": "豢ｻ蜉ｨ扈捺據",
+     "time": "2026-11-21T19:59:59.000Z"
+    },
+    {
+     "title": "螂門干鬚�叙謌ｪ豁｢",
+     "time": "2026-11-28T19:59:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ark_act3autochess",
+   "game": "ark",
+   "title": "卫戍协议:规程",
+   "source": "https://prts.wiki/w/%E6%B4%BB%E5%8A%A8%E4%B8%80%E8%A7%88",
+   "stages": [
+    {
+     "title": "豢ｻ蜉ｨ蠑\u001a蜷ｯ",
+     "time": "2026-11-08T08:00:00.000Z"
+    },
+    {
+     "title": "豢ｻ蜉ｨ扈捺據",
+     "time": "2099-09-08T19:59:59.000Z"
     }
    ]
   },
