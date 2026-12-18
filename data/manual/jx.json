@@ -2,18 +2,31 @@
  "note": "半自动维护：人工整理，来源见每条 source",
  "events": [
   {
-   "id": "jx_20261207_patch",
+   "id": "jx_winter_solstice_2026",
    "game": "jx",
-   "title": "12月7日版本更新",
+   "title": "冬至活动·温泉山庄",
    "source": "https://jx3.seasungames.cn/#/",
    "stages": [
     {
-     "title": "版本更新",
-     "time": "2026-12-07T00:00:00+08:00",
+     "title": "冬至活动开启",
+     "time": "2026-12-21T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "jx_daoguiyixian_2026",
+   "game": "jx",
+   "title": "《道诡异仙》×《火旺》联动",
+   "source": "https://jx3.seasungames.cn/#/",
+   "stages": [
+    {
+     "title": "联动开启",
+     "time": "2026-12-21T00:00:00+08:00",
      "allDay": true
     }
    ]
   }
  ],
- "updatedAt": "2026-12-07T08:00:00Z"
+ "updatedAt": "2026-12-18T04:12:00Z"
 }
