@@ -18,6 +18,8 @@ export function parseArk(j){
   const iso=sec=>new Date(sec*1000).toISOString(),out=[];
   for(const a of Object.values(info)){
     if(!a||typeof a.name!=="string"||!Number.isFinite(a.startTime)||!Number.isFinite(a.endTime))continue;
+    // 游戏数据偶尔用 2099 年作为“尚未填写结束时间”的占位值；不要把它当成持续几十年的活动。
+    if(a.endTime-a.startTime>370*86400)continue;
     if(a.type==="LOGIN_ONLY"||a.type==="UNIQUE_ONLY")continue;               // 跳过纯登录签到和一次性活动。
     if(!(a.hasStage||a.displayOnHome||a.type==="AUTOCHESS_SEASON"))continue; // 只保留有活动关卡、主界面展示或自走棋赛季的活动。
     const stages=[{title:"活动开始",time:iso(a.startTime)},{title:"活动结束",time:iso(a.endTime)}];
