@@ -99,7 +99,7 @@ h2{margin:24px 0 2px;font-size:13px;font-weight:600;color:var(--muted)}
 const GAMES={ark:["明日方舟","#5b6bdf"],yy:["燕云十六声","#3fa7a0"],ff:["FF14","#8a74d8"],jx:["剑网三","#d07a8a"]};
 const KEY="xyj-v1",D=86400000,$=s=>document.querySelector(s);
 /* 远程公共日程：部署后可把同目录 events.json 交给 GitHub Actions 自动更新 */
-const REMOTE_EVENTS_URL="./events.json";
+const REMOTE_EVENTS_URL="./data/events.json";
 const REMOTE_CACHE_KEY="xyj-remote-events-v1";
 let REMOTE={events:[],updatedAt:null,status:"loading",message:"正在更新公共日程…"};
 const def=()=>({enabled:Object.keys(GAMES),tasks:[],marks:[],events:[],sample:true});
@@ -131,7 +131,11 @@ const sample=()=>[
 ];
 const allEv=()=>[...(REMOTE.events.length?REMOTE.events:(S.sample?sample():[])),...S.events];
 const validRemoteEvent=e=>e&&typeof e.id==="string"&&GAMES[e.g]&&typeof e.t==="string"&&Array.isArray(e.st)&&e.st.length;
-const normalizeRemoteEvent=e=>({...e,st:e.st.map(x=>[String(x[0]||"事件"),Number(x[1]),x[2]?1:0]).filter(x=>Number.isFinite(x[1]))});
+const normalizeRemoteEvent=e=>{
+  if(e&&Array.isArray(e.st))return {...e,st:e.st.map(x=>[String(x[0]||"事件"),Number(x[1]),x[2]?1:0]).filter(x=>Number.isFinite(x[1]))};
+  const st=(e&&Array.isArray(e.stages)?e.stages:[]).map(x=>[String(x.title||"事件"),Date.parse(x.time),x.allDay?1:0]).filter(x=>Number.isFinite(x[1]));
+  return {id:String((e&&e.id)||""),g:e&&e.game,t:e&&e.title,src:(e&&e.source)||"",st};
+};
 function loadRemoteCache(){
   try{const c=JSON.parse(localStorage.getItem(REMOTE_CACHE_KEY)||"null");if(c&&Array.isArray(c.events)){REMOTE.events=c.events.map(normalizeRemoteEvent).filter(validRemoteEvent);REMOTE.updatedAt=c.updatedAt||null;REMOTE.status="cached";REMOTE.message="当前显示上次成功更新的数据。"}}catch(e){}
 }
