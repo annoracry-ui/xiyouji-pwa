@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:11:35.302Z",
+ "updatedAt": "2026-12-18T04:12:00.000Z",
  "games": {
   "ark": {
    "status": "ok",
@@ -9,17 +9,17 @@
   "yy": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-07T08:00:00Z"
+   "at": "2026-12-18T04:12:00Z"
   },
   "ff": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-07T08:00:00Z"
+   "at": "2026-12-18T04:12:00Z"
   },
   "jx": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-07T08:00:00Z"
+   "at": "2026-12-18T04:12:00Z"
   }
  },
  "events": [
@@ -84,51 +84,40 @@
    ]
   },
   {
-   "id": "ark_act3autochess",
-   "game": "ark",
-   "title": "卫戍协议:规程",
-   "source": "https://prts.wiki/w/%E6%B4%BB%E5%8A%A8%E4%B8%80%E8%A7%88",
-   "stages": [
-    {
-     "title": "活动开始",
-     "time": "2026-11-08T08:00:00.000Z"
-    },
-    {
-     "title": "活动结束",
-     "time": "2099-09-08T19:59:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "yy_jiangnan",
+   "id": "yy_anniversary_2026",
    "game": "yy",
-   "title": "二周年前瞻与江南版本",
-   "source": "https://n.yam.com/Article/20261201870435",
+   "title": "二周年庆与年度版本「破界」",
+   "source": "https://www.yysls.cn/news/official/20261205/37780_1322100.html",
    "stages": [
     {
-     "title": "年度前瞻发布会",
-     "time": "2026-12-04T20:30:00+08:00"
+     "title": "周年庆活动「天下闻君」开启",
+     "time": "2026-12-11T00:00:00+08:00",
+     "allDay": true
     },
     {
-     "title": "江南版本「最忆江南」上线",
+     "title": "年度版本「破界」上线",
      "time": "2026-12-25T00:00:00+08:00",
      "allDay": true
+    },
+    {
+     "title": "本阶段周年福利发放至",
+     "time": "2027-01-09T23:59:00+08:00"
     }
    ]
   },
   {
-   "id": "ff_ff16_rerun",
+   "id": "ff_starlight_2026",
    "game": "ff",
-   "title": "FF14 × FF16 联动复刻",
-   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "title": "星芒节与承载友情的雪橇",
+   "source": "https://ff.web.sdo.com/web6/news/newsDetail.asp?CategoryID=5310&id=396533",
    "stages": [
     {
      "title": "活动开始",
-     "time": "2026-11-18T16:00:00+08:00"
+     "time": "2026-12-17T16:00:00+08:00"
     },
     {
      "title": "活动结束",
-     "time": "2026-12-09T22:59:00+08:00"
+     "time": "2026-12-31T22:59:00+08:00"
     }
    ]
   },
@@ -149,14 +138,27 @@
    ]
   },
   {
-   "id": "jx_20261207_patch",
+   "id": "jx_winter_solstice_2026",
    "game": "jx",
-   "title": "12月7日版本更新",
+   "title": "冬至活动·温泉山庄",
    "source": "https://jx3.seasungames.cn/#/",
    "stages": [
     {
-     "title": "版本更新",
-     "time": "2026-12-07T00:00:00+08:00",
+     "title": "冬至活动开启",
+     "time": "2026-12-21T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "jx_daoguiyixian_2026",
+   "game": "jx",
+   "title": "《道诡异仙》×《火旺》联动",
+   "source": "https://jx3.seasungames.cn/#/",
+   "stages": [
+    {
+     "title": "联动开启",
+     "time": "2026-12-21T00:00:00+08:00",
      "allDay": true
     }
    ]
