@@ -2,18 +2,18 @@
  "note": "半自动维护：人工整理，来源见每条 source",
  "events": [
   {
-   "id": "ff_ff16_rerun",
+   "id": "ff_starlight_2026",
    "game": "ff",
-   "title": "FF14 × FF16 联动复刻",
-   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "title": "星芒节与承载友情的雪橇",
+   "source": "https://ff.web.sdo.com/web6/news/newsDetail.asp?CategoryID=5310&id=396533",
    "stages": [
     {
      "title": "活动开始",
-     "time": "2026-11-18T16:00:00+08:00"
+     "time": "2026-12-17T16:00:00+08:00"
     },
     {
      "title": "活动结束",
-     "time": "2026-12-09T22:59:00+08:00"
+     "time": "2026-12-31T22:59:00+08:00"
     }
    ]
   },
@@ -34,5 +34,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-07T08:00:00Z"
+ "updatedAt": "2026-12-18T04:12:00Z"
 }
