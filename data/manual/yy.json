@@ -18,11 +18,154 @@
      "allDay": true
     },
     {
-     "title": "本阶段周年福利发放至",
-     "time": "2027-01-09T23:59:00+08:00"
+     "title": "本阶段和鸣道具累计发放至",
+     "time": "2027-01-09T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_ruyingsuixing_2026",
+   "game": "yy",
+   "title": "限时玩法「如影随形」",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323260.html",
+   "stages": [
+    {
+     "title": "玩法开启",
+     "time": "2026-12-18T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "玩法结束",
+     "time": "2027-01-15T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_zheshuihanzhang_2026",
+   "game": "yy",
+   "title": "发饰「折水含章」限时优惠",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323260.html",
+   "stages": [
+    {
+     "title": "优惠上架",
+     "time": "2026-12-18T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "恢复原价",
+     "time": "2027-01-01T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_anniversary_choice_2026",
+   "game": "yy",
+   "title": "二周年自选套装（23选1）",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323260.html",
+   "stages": [
+    {
+     "title": "版本开启后免费领取",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_zhongshengyiju_2026",
+   "game": "yy",
+   "title": "周年玩法「众生弈局」",
+   "source": "https://www.yysls.cn/news/official/20261211/37780_1322738.html",
+   "stages": [
+    {
+     "title": "周年版本上线",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_season_pass_2026",
+   "game": "yy",
+   "title": "新赛季战令「踏尘嚣」套装",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323261.html",
+   "stages": [
+    {
+     "title": "版本更新后开放战令",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_ruihexian_2026",
+   "game": "yy",
+   "title": "套装「瑞鹤仙」限时返场",
+   "source": "https://www.yysls.cn/news/official/20261219/37780_1323345.html",
+   "stages": [
+    {
+     "title": "版本更新后返场",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "返场结束，栖云枝、九皋露回收",
+     "time": "2027-01-18T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_qiguanglueying_2026",
+   "game": "yy",
+   "title": "周年绝版「栖光掠影」与「明月照雪」",
+   "source": "https://www.yysls.cn/news/official/20261219/37780_1323345.html",
+   "stages": [
+    {
+     "title": "更新后礼盒开售、发型开放兑换",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "礼盒停售、发型兑换截止",
+     "time": "2027-01-29T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_huadengbaiqu_2026",
+   "game": "yy",
+   "title": "扇武器外观礼盒「华灯百趣」",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323261.html",
+   "stages": [
+    {
+     "title": "版本更新后上架",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "限时售卖结束",
+     "time": "2027-01-08T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_xingluo_2026",
+   "game": "yy",
+   "title": "闻音商店「星罗·北斗斟浆」「星罗·太白飞芒」",
+   "source": "https://www.yysls.cn/news/official/20261218/37780_1323261.html",
+   "stages": [
+    {
+     "title": "横刀、陌刀外观上架",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "限时上架结束",
+     "time": "2027-06-23T05:00:00+08:00"
     }
    ]
   }
  ],
- "updatedAt": "2026-12-18T04:12:00Z"
+ "updatedAt": "2026-12-19T04:32:00Z"
 }
