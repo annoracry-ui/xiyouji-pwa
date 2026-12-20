@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:24:22.854Z",
+ "updatedAt": "2026-12-20T12:30:06+08:00",
  "games": {
   "ark": {
    "status": "ok",
@@ -14,7 +14,7 @@
   "ff": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-18T04:12:00Z"
+   "at": "2026-12-20T12:30:04+08:00"
   },
   "jx": {
    "status": "ok",
@@ -229,6 +229,22 @@
    ]
   },
   {
+   "id": "ff_mogmog_2",
+   "game": "ff",
+   "title": "莫古莫古★大收集 天文的行路 第2阶段",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-12-01T16:00:00+08:00"
+    },
+    {
+     "title": "活动结束（指南书领奖至8.05更新前，道具兑换至8.1更新前）",
+     "time": "2027-01-12T15:59:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "ff_starlight_2026",
    "game": "ff",
    "title": "星芒节与承载友情的雪橇",
@@ -241,22 +257,6 @@
     {
      "title": "活动结束",
      "time": "2026-12-31T22:59:00+08:00"
-    }
-   ]
-  },
-  {
-   "id": "ff_mogmog_2",
-   "game": "ff",
-   "title": "莫古莫古★大收集 天文的行路 第2阶段",
-   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
-   "stages": [
-    {
-     "title": "活动开始",
-     "time": "2026-12-01T16:00:00+08:00"
-    },
-    {
-     "title": "活动结束",
-     "time": "2027-01-12T15:59:00+08:00"
     }
    ]
   },
