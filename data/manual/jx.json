@@ -2,6 +2,22 @@
  "note": "半自动维护：人工整理，来源见每条 source",
  "events": [
   {
+   "id": "jx_charge_dec_2026",
+   "game": "jx",
+   "title": "充消回馈·联动头饰「二神相」",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "累计充消开始",
+     "time": "2026-12-03T07:00:00+08:00"
+    },
+    {
+     "title": "充消回馈活动结束",
+     "time": "2027-01-21T07:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "jx_winter_solstice_2026",
    "game": "jx",
    "title": "冬至活动·温泉山庄",
@@ -9,8 +25,11 @@
    "stages": [
     {
      "title": "冬至活动开启",
-     "time": "2026-12-21T00:00:00+08:00",
-     "allDay": true
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "冬至活动结束",
+     "time": "2027-01-04T07:00:00+08:00"
     }
    ]
   },
@@ -21,12 +40,115 @@
    "source": "https://jx3.seasungames.cn/#/",
    "stages": [
     {
-     "title": "联动开启",
-     "time": "2026-12-21T00:00:00+08:00",
-     "allDay": true
+     "title": "诡界求真、全勤入院签到、怪谈同契开启",
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "联动玩法、签到及网页活动结束",
+     "time": "2027-01-18T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_rubbing_dec_2026",
+   "game": "jx",
+   "title": "外装与普通武器拓印限时五折",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "拓印五折开启",
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "拓印五折结束",
+     "time": "2027-01-04T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_points_dec_2026",
+   "game": "jx",
+   "title": "300%积分回馈",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "积分回馈开启",
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "积分回馈结束",
+     "time": "2026-12-28T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_housing_dec_2026",
+   "game": "jx",
+   "title": "家园新赛季·结庐江湖过渡期",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "新赛季过渡期开始",
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "上赛季领域加成过渡期结束",
+     "time": "2027-01-21T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_fame_210k_2026",
+   "game": "jx",
+   "title": "21万资历限时铭牌「天下识君」",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "开放获取，至2027年12月家园新赛季开启前",
+     "time": "2026-12-21T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_daogui_shop_2026",
+   "game": "jx",
+   "title": "联动外装、登录送券与同期商城限时上架",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "满级登录领铜钱面罩八折券，铜钱面罩、祭目纱上架",
+     "time": "2026-12-21T07:00:00+08:00"
+    },
+    {
+     "title": "水火癫道可交易款限量上架",
+     "time": "2026-12-21T20:05:00+08:00"
+    },
+    {
+     "title": "岁渊无恙可交易款限量上架",
+     "time": "2026-12-21T20:07:00+08:00"
+    },
+    {
+     "title": "尘名扬旌可交易款限量上架",
+     "time": "2026-12-21T20:09:00+08:00"
+    },
+    {
+     "title": "流翼织梦左肩饰可交易款限量上架",
+     "time": "2026-12-21T20:11:00+08:00"
+    },
+    {
+     "title": "流翼织梦右肩饰可交易款限量上架",
+     "time": "2026-12-21T20:13:00+08:00"
+    },
+    {
+     "title": "套装、称号与肩饰不可交易款上架",
+     "time": "2026-12-21T20:15:00+08:00"
+    },
+    {
+     "title": "限时售卖及登录送券结束",
+     "time": "2027-01-21T07:00:00+08:00"
     }
    ]
   }
  ],
- "updatedAt": "2026-12-18T04:12:00Z"
+ "updatedAt": "2026-12-21T12:36:27+08:00"
 }
