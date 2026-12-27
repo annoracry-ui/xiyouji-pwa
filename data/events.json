@@ -1,10 +1,12 @@
 {
- "updatedAt": "2026-12-27T12:36:09+08:00",
+ "updatedAt": "2026-12-27T10:56:12.444Z",
  "games": {
   "ark": {
-   "status": "ok",
+   "status": "failed",
    "kind": "auto",
-   "at": "2026-12-27T01:09:33.243Z"
+   "at": "2026-12-27T01:09:33.243Z",
+   "error": "HTTP 503",
+   "failedAt": "2026-12-27T10:56:12.444Z"
   },
   "yy": {
    "status": "ok",
