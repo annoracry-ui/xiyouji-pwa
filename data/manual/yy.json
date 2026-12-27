@@ -13,7 +13,7 @@
      "allDay": true
     },
     {
-     "title": "年度版本「破界」上线",
+     "title": "年度版本「破界」上线 · 3.0.0「惊梦夜泊舟」",
      "time": "2026-12-25T00:00:00+08:00",
      "allDay": true
     },
@@ -165,7 +165,151 @@
      "time": "2027-06-23T05:00:00+08:00"
     }
    ]
+  },
+  {
+   "id": "yy_leishijinsheng_2026",
+   "game": "yy",
+   "title": "周年充值回馈「累世金声」",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324055.html",
+   "stages": [
+    {
+     "title": "版本更新后开启",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-01-29T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_huangzhongfayue_2026",
+   "game": "yy",
+   "title": "和鸣·玉振扬音「黄钟发越」赛季",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324055.html",
+   "stages": [
+    {
+     "title": "版本更新后开启",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "赛季结束",
+     "time": "2027-04-02T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_qinglaihuixiang_2026",
+   "game": "yy",
+   "title": "周年限定「清籁回响」·岁华碧海流辉",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324054.html",
+   "stages": [
+    {
+     "title": "版本更新后开启",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "活动结束，按保底进度结算返还",
+     "time": "2027-02-08T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_jiuxiaoyoulong_2026",
+   "game": "yy",
+   "title": "盘龙棍外观「藏音·九霄游龙」",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324052.html",
+   "stages": [
+    {
+     "title": "和鸣商店限时上架360天",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_taixuyunque_2026",
+   "game": "yy",
+   "title": "天驷坐骑外观「天工·太虚云阙」",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324053.html",
+   "stages": [
+    {
+     "title": "和鸣商店限时上架365天",
+     "time": "2026-12-25T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_hongloumeng_2026",
+   "game": "yy",
+   "title": "87版《红楼梦》联动第一章",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324053.html",
+   "stages": [
+    {
+     "title": "首期奇遇及主题活动开启",
+     "time": "2026-12-27T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "yy_hongloumeng_shop_2026",
+   "game": "yy",
+   "title": "《红楼梦》联动外观「枉凝眉」「抛红豆」「望春休去」",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324053.html",
+   "stages": [
+    {
+     "title": "限时上架",
+     "time": "2026-12-27T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "套装、礼包停售，发型兑换截止",
+     "time": "2027-02-01T05:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_yuanheping_2026",
+   "game": "yy",
+   "title": "袁和平签名海报与歌叽周边抽奖",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324052.html",
+   "stages": [
+    {
+     "title": "官方小程序福袋抽奖参与截止",
+     "time": "2026-12-30T12:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_kuanian_2026",
+   "game": "yy",
+   "title": "燕云 × bilibili 跨年晚会合作舞台",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324053.html",
+   "stages": [
+    {
+     "title": "跨年晚会特别合作舞台",
+     "time": "2026-12-31T19:30:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_yanyue_2026",
+   "game": "yy",
+   "title": "二周年特别演出「燕乐·共鸣时2.0」",
+   "source": "https://www.yysls.cn/news/official/20261225/37780_1324054.html",
+   "stages": [
+    {
+     "title": "武汉特别演出",
+     "time": "2027-01-09T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-19T04:32:00Z"
+ "updatedAt": "2026-12-27T12:36:07+08:00"
 }
