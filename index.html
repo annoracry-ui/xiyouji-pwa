@@ -48,7 +48,7 @@ h2{margin:24px 0 2px;font-size:13px;font-weight:600;color:var(--muted)}
 .week button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0;text-align:center}
 .week i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:500;color:var(--ink)}
 .week .on i{background:var(--accent);color:#fff}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:6px}
 .chips button{padding:6px 13px;border-radius:99px;background:var(--wash);font-size:14px;white-space:nowrap}
 .chips .on{background:var(--ink);color:var(--paper)}
 .foot{margin-top:18px;font-size:12px;color:var(--muted);line-height:1.7}
@@ -72,7 +72,7 @@ h2{margin:24px 0 2px;font-size:13px;font-weight:600;color:var(--muted)}
 .ibtn{color:var(--accent);font-size:15px;padding:6px 0}
 #sheet{position:fixed;inset:0;background:rgba(20,24,50,.4);display:flex;align-items:flex-end;z-index:20}
 #sheet[hidden]{display:none}
-.sheet{background:var(--paper);width:100%;max-height:88%;overflow-y:auto;border-radius:24px 24px 0 0;padding:18px 22px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:12px}
+.sheet{background:var(--paper);width:100%;max-height:100%;overflow:hidden;grid-template-rows:auto minmax(0,1fr) auto;border-radius:24px 24px 0 0;padding:18px 22px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:12px}
 .sheet h3{margin:0;font-size:18px}
 .sheet label{font-size:13px;color:var(--muted);display:grid;gap:6px}
 .sheet .acts{display:flex;justify-content:space-between;gap:12px}
@@ -84,6 +84,17 @@ h2{margin:24px 0 2px;font-size:13px;font-weight:600;color:var(--muted)}
 .sw{appearance:none;-webkit-appearance:none;width:51px;height:31px;border-radius:99px;background:var(--done);position:relative;padding:0;flex:0 0 auto}
 .sw::after{content:"";position:absolute;left:2px;top:2px;width:27px;height:27px;border-radius:50%;background:#fff;transition:left .15s}
 .sw:checked{background:var(--accent)}.sw:checked::after{left:22px}
+html,body,#app{overflow:hidden;overscroll-behavior:none}
+#app{height:100dvh}
+#main,.fields{min-width:0;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;overflow-wrap:anywhere}
+#main.locked{overflow:hidden}
+.row>*,.bar>*,.sheet,.sheet label,input,select,textarea{min-width:0;max-width:100%}
+#sheet{height:var(--vh,100%);top:var(--top,0px);bottom:auto;overflow:hidden;overscroll-behavior:none;touch-action:pan-y pinch-zoom;padding-top:max(8px,env(safe-area-inset-top))}
+.sheet,.fields,.sheet label{grid-template-columns:minmax(0,1fr)}
+.fields{display:grid;gap:12px;grid-auto-rows:max-content;scroll-padding:8px;padding:3px}
+.sheet :is(input,select,textarea){font-size:16px}
+@media(max-width:360px){#main,.sheet{padding-inline:14px}}
+@media(max-height:480px){.sheet{padding-block:8px max(8px,env(safe-area-inset-bottom));gap:6px}}
 </style>
 </head>
 <body>
@@ -239,10 +250,10 @@ function my(){
 const gsel=(id,v,none)=>`<select id="${id}">${none?`<option value="">不指定</option>`:""}${Object.keys(GAMES).map(g=>`<option value="${g}" ${g===v?"selected":""}>${GAMES[g][0]}</option>`).join("")}</select>`;
 function sheet(){
   const k=V.sheet;if(!k)return "";
-  if(k.k==="task")return `<div class="sheet"><h3>我的事项</h3><label>要做的事<input id="f-t" placeholder="例如：整理拍照点收藏"></label><label>游戏${gsel("f-g","",1)}</label><div class="acts"><button class="gbtn" data-act="close">取消</button><button class="pbtn" data-act="tasksave">添加</button></div></div>`;
+  if(k.k==="task")return `<div class="sheet"><h3>我的事项</h3><div class="fields"><label>要做的事<input id="f-t" placeholder="例如：整理拍照点收藏"></label><label>游戏${gsel("f-g","",1)}</label></div><div class="acts"><button class="gbtn" data-act="close">取消</button><button class="pbtn" data-act="tasksave">添加</button></div></div>`;
   if(k.k==="mark"){const b=S.marks.find(x=>x.id===k.id)||{t:"",l:"",g:"ark",n:""};
-    return `<div class="sheet"><h3>${k.id?"攻略":"收藏攻略"}</h3><label>标题<input id="f-t" value="${esc(b.t)}"></label><label>链接<input id="f-l" inputmode="url" autocapitalize="off" value="${esc(b.l)}"></label><label>游戏${gsel("f-g",b.g)}</label><label>我的备注<textarea id="f-n" placeholder="写给以后的自己">${esc(b.n)}</textarea></label>${b.l?`<a class="ibtn" href="${esc(b.l)}" target="_blank" rel="noopener">打开链接</a>`:""}<div class="acts">${k.id?`<button class="gbtn" data-act="markdel" data-id="${k.id}">${V.imp==="m"+k.id?"确认删除":"删除"}</button>`:`<button class="gbtn" data-act="close">取消</button>`}<button class="pbtn" data-act="marksave" data-id="${k.id||""}">保存</button></div></div>`}
-  if(k.k==="ev")return `<div class="sheet"><h3>添加活动</h3><label>活动名称<input id="f-t"></label><label>游戏${gsel("f-g","ark")}</label><label>阶段，一行一个：名称，日期 时间<textarea id="f-s" placeholder="活动开启，2026-12-10 10:00&#10;商店关闭，2026-12-20 03:59&#10;活动结束，2026-12-22 03:59"></textarea></label><p class="err" id="f-e"></p><div class="acts"><button class="gbtn" data-act="close">取消</button><button class="pbtn" data-act="evsave">保存</button></div></div>`;
+    return `<div class="sheet"><h3>${k.id?"攻略":"收藏攻略"}</h3><div class="fields"><label>标题<input id="f-t" value="${esc(b.t)}"></label><label>链接<input id="f-l" inputmode="url" autocapitalize="off" value="${esc(b.l)}"></label><label>游戏${gsel("f-g",b.g)}</label><label>我的备注<textarea id="f-n" placeholder="写给以后的自己">${esc(b.n)}</textarea></label>${b.l?`<a class="ibtn" href="${esc(b.l)}" target="_blank" rel="noopener">打开链接</a>`:""}</div><div class="acts">${k.id?`<button class="gbtn" data-act="markdel" data-id="${k.id}">${V.imp==="m"+k.id?"确认删除":"删除"}</button>`:`<button class="gbtn" data-act="close">取消</button>`}<button class="pbtn" data-act="marksave" data-id="${k.id||""}">保存</button></div></div>`}
+  if(k.k==="ev")return `<div class="sheet"><h3>添加活动</h3><div class="fields"><label>活动名称<input id="f-t"></label><label>游戏${gsel("f-g","ark")}</label><label>阶段，一行一个：名称，日期 时间<textarea id="f-s" placeholder="活动开启，2026-12-10 10:00&#10;商店关闭，2026-12-20 03:59&#10;活动结束，2026-12-22 03:59"></textarea></label><p class="err" id="f-e"></p></div><div class="acts"><button class="gbtn" data-act="close">取消</button><button class="pbtn" data-act="evsave">保存</button></div></div>`;
   return "";
 }
 
@@ -253,6 +264,21 @@ function render(){
   if(reset){m.scrollTop=0;reset=false}
   document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.v===V.tab));
   const s=$("#sheet");s.innerHTML=sheet();s.hidden=!V.sheet;
+  m.classList.toggle("locked",!!V.sheet);
+  $("#app").inert=!!V.sheet;
+  fitSheet();
+}
+function fitSheet(){
+  const vv=window.visualViewport, s=$("#sheet");
+  if(s.hidden||!vv||vv.scale!==1)return;
+  s.style.setProperty("--vh",vv.height+"px");
+  s.style.setProperty("--top",vv.offsetTop+"px");
+  const f=document.activeElement;
+  if(f?.closest(".fields"))f.scrollIntoView({block:"nearest"});
+}
+if(window.visualViewport){
+  visualViewport.addEventListener("resize",fitSheet);
+  visualViewport.addEventListener("scroll",fitSheet);
 }
 const val=id=>($(id)||{}).value||"";
 const uid=()=>"u"+Date.now()+Math.floor(Math.random()*1e3);
