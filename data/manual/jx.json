@@ -148,7 +148,74 @@
      "time": "2027-01-21T07:00:00+08:00"
     }
    ]
+  },
+  {
+   "id": "jx_baizhanzhufeng_2026",
+   "game": "jx",
+   "title": "百战逐锋",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "修罗之印掉落数量及镜中琴音奇遇触发概率提高",
+     "time": "2026-12-28T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "活动结束，殊影残页·捌停止掉落",
+     "time": "2027-03-01T00:00:00+08:00",
+     "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "jx_winter_materials_2026",
+   "game": "jx",
+   "title": "温泉山庄·调整经营人数后未返还材料补发",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "维护后，受影响档主进入自己的山庄可获补发，留意仓库容量",
+     "time": "2026-12-28T00:00:00+08:00",
+     "allDay": true
+    },
+    {
+     "title": "冬至活动结束，补发截止",
+     "time": "2027-01-04T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_hexifeijian_2026",
+   "game": "jx",
+   "title": "河西飞剑",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "活动开启，每日最多开10个宝箱",
+     "time": "2026-12-28T07:00:00+08:00"
+    },
+    {
+     "title": "无需持有对应武器即可用金币收集外观的优惠期结束",
+     "time": "2027-01-04T07:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-01-11T07:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "jx_jiutian_auction2_2026",
+   "game": "jx",
+   "title": "九天新服·群雄争霸",
+   "source": "https://jx3.xoyo.com/launcher/update/latest.html",
+   "stages": [
+    {
+     "title": "第二轮拍卖开启（限有资格的侠士）",
+     "time": "2026-12-28T20:00:00+08:00"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-21T12:36:27+08:00"
+ "updatedAt": "2026-12-28T12:26:41+08:00"
 }
