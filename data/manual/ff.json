@@ -2,6 +2,22 @@
  "note": "半自动维护：人工整理，来源见每条 source",
  "events": [
   {
+   "id": "ff_monthly_launch_2026",
+   "game": "ff",
+   "title": "月卡启航计划",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-07-25T18:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-03-01T14:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "ff_mogmog_2",
    "game": "ff",
    "title": "莫古莫古★大收集 天文的行路 第2阶段",
@@ -30,6 +46,22 @@
     {
      "title": "活动结束",
      "time": "2026-12-31T22:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "ff_heavensturn_2027",
+   "game": "ff",
+   "title": "羊佑织梦降神节",
+   "source": "https://actff1.web.sdo.com/project/20261214Heavensturn/j5bu5khl5gu9/index.html",
+   "stages": [
+    {
+     "title": "活动开始，15级可在舰尾楼接取任务",
+     "time": "2026-12-31T23:00:00+08:00"
+    },
+    {
+     "title": "任务接取及完成截止",
+     "time": "2027-01-18T22:59:00+08:00"
     }
    ]
   },
@@ -64,5 +96,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-29T12:26:54+08:00"
+ "updatedAt": "2027-01-01T12:33:35+08:00"
 }
