@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:23:24.594Z",
+ "updatedAt": "2027-01-01T12:33:37+08:00",
  "games": {
   "ark": {
    "status": "ok",
@@ -9,12 +9,12 @@
   "yy": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-27T12:36:07+08:00"
+   "at": "2027-01-01T12:33:33+08:00"
   },
   "ff": {
    "status": "ok",
    "kind": "manual",
-   "at": "2026-12-29T12:26:54+08:00"
+   "at": "2027-01-01T12:33:35+08:00"
   },
   "jx": {
    "status": "ok",
@@ -360,6 +360,58 @@
    ]
   },
   {
+   "id": "yy_jingmeng_20270101",
+   "game": "yy",
+   "title": "3.0.0「惊梦夜泊舟」元旦更新",
+   "source": "https://www.yysls.cn/news/update/20261231/40412_1324767.html",
+   "stages": [
+    {
+     "title": "套装「椒灼生香」、手甲「万籁·红霞映日」与双刀「万籁·山海苍苍」上架",
+     "time": "2027-01-01T00:00:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_yuanlaiyouxi_2027",
+   "game": "yy",
+   "title": "元来有喜",
+   "source": "https://www.yysls.cn/news/update/20261231/40412_1324767.html",
+   "stages": [
+    {
+     "title": "累计登录7日可得配饰「雪融融」、绕梁之音×2等奖励",
+     "time": "2027-01-01T05:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-01-15T04:59:59+08:00"
+    }
+   ]
+  },
+  {
+   "id": "yy_zhaoxigongshang_202701",
+   "game": "yy",
+   "title": "朝夕共赏·一月签到",
+   "source": "https://www.yysls.cn/news/update/20261231/40412_1324767.html",
+   "stages": [
+    {
+     "title": "每日签到开启",
+     "time": "2027-01-01T05:00:00+08:00"
+    },
+    {
+     "title": "签到可领折音券×1",
+     "time": "2027-01-08T05:00:00+08:00"
+    },
+    {
+     "title": "签到可领折音券×1",
+     "time": "2027-01-26T05:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-02-01T04:59:59+08:00"
+    }
+   ]
+  },
+  {
    "id": "yy_yanyue_2026",
    "game": "yy",
    "title": "二周年特别演出「燕乐·共鸣时2.0」",
@@ -369,6 +421,22 @@
      "title": "武汉特别演出",
      "time": "2027-01-09T00:00:00+08:00",
      "allDay": true
+    }
+   ]
+  },
+  {
+   "id": "ff_monthly_launch_2026",
+   "game": "ff",
+   "title": "月卡启航计划",
+   "source": "https://actff1.web.sdo.com/Project/20181018ffactive/index.html",
+   "stages": [
+    {
+     "title": "活动开始",
+     "time": "2026-07-25T18:00:00+08:00"
+    },
+    {
+     "title": "活动结束",
+     "time": "2027-03-01T14:00:00+08:00"
     }
    ]
   },
@@ -401,6 +469,22 @@
     {
      "title": "活动结束",
      "time": "2026-12-31T22:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "ff_heavensturn_2027",
+   "game": "ff",
+   "title": "羊佑织梦降神节",
+   "source": "https://actff1.web.sdo.com/project/20261214Heavensturn/j5bu5khl5gu9/index.html",
+   "stages": [
+    {
+     "title": "活动开始，15级可在舰尾楼接取任务",
+     "time": "2026-12-31T23:00:00+08:00"
+    },
+    {
+     "title": "任务接取及完成截止",
+     "time": "2027-01-18T22:59:00+08:00"
     }
    ]
   },
